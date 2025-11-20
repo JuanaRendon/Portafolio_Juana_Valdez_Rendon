@@ -1,0 +1,28 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Acerca de</h1>
+<span class="subheading">Biografía</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="Foto de Juana Valdez Rendón">
+    </div>
+
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Juana Valdez Rendón</h2>
+
+        <p>Nacida en Xonacatlán, Estado de México, actualmente curso mis estudios en la Universidad Tecnológica del Valle de Toluca (UTVT), donde he adquirido una formación sólida en Tecnologías de la Información.</p>
+
+        <p>Me interesa el desarrollo web, el soporte técnico y la creación de soluciones digitales utilizando herramientas modernas como Laravel, React Native, NestJS y TypeScript. Disfruto aprender nuevas tecnologías y trabajar en proyectos que representen un reto profesional.</p>
+
+        <p>Mi objetivo es seguir creciendo en el ámbito tecnológico, desarrollando proyectos que aporten valor y a la vez fortalezcan mis conocimientos y habilidades.</p>
+    </div>
+</div>
+{% endblock %}
